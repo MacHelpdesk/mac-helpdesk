@@ -19,6 +19,7 @@ mac-dropbox
 mac-timemachine-fix
 mac-resource-diagnose
 mac-disk-space
+mac-system
 mac-network-test
 mac-trackpad-test
 "
