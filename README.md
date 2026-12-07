@@ -11,7 +11,7 @@
 | 工具 | 做什麼 | 形式 |
 |---|---|---|
 | [`mac-printer-setup`](https://github.com/MacHelpdesk/mac-printer-setup) | 連不到網路印表機時，找出它在網路的哪一層並修好佇列；依目前連得到哪台印表機自動切換預設印表機 | Claude Code plugin、bash 腳本 |
-| [`mac-dropbox`](https://github.com/MacHelpdesk/mac-dropbox) | Dropbox 卡住不同步時，量測 Dropbox 與 File Provider 的狀態，對照已知問題的知識庫找出原因並處理；整理 Dropbox 資料夾裡的檔案之前，確認哪些是僅線上的、需要時先問再下載。plugin 帶兩個 hook：每則訊息與每個 Bash 指令都會啟動一支很短的腳本，在用得上時提醒 Claude 有這兩個 skill；要在 Dropbox 資料夾裡複製、搬移或打包的 Bash 指令，每個 session 第一次會先被擋下 | Claude Code plugin、bash 腳本 |
+| [`mac-dropbox`](https://github.com/MacHelpdesk/mac-dropbox) | Dropbox 卡住不同步時，量測 Dropbox 與 File Provider 的狀態，對照已知問題的知識庫找出原因並處理；整理 Dropbox 資料夾裡的檔案之前，確認哪些是僅線上的、需要時先問再下載。plugin 帶 hook：每則訊息、每個 Bash 指令與每次 Read 都會啟動一支很短的腳本，在用得上時提醒 Claude 有這兩個 skill（提到 Dropbox、工作目錄或要動的檔案在 Dropbox 資料夾裡）；hook 只附提醒，不擋任何指令 | Claude Code plugin、bash 腳本 |
 | [`mac-timemachine-fix`](https://github.com/MacHelpdesk/mac-timemachine-fix) | 時光機一直失敗時，量測設定、本機參考快照、剩餘空間與 backupd 的 log，對照已知問題的知識庫找出原因；量出常見的可排除位置，幫你決定排除清單 | Claude Code plugin、bash 腳本 |
 | [`mac-resource-diagnose`](https://github.com/MacHelpdesk/mac-resource-diagnose) | Mac 變慢時，量測 CPU 負載、記憶體壓力與 swap、最吃資源的程序，以及登入時會自己啟動的背景項目，對照已知狀況的知識庫分辨是哪一種。八個 skill：每一種資源一對 diagnose（只量測）與 fix（先問才動手），加上兩個總入口 | Claude Code plugin、bash 腳本 |
 | [`mac-disk-space`](https://github.com/MacHelpdesk/mac-disk-space) | 設計中。磁碟快滿時量出空間去哪了、哪些能清、清了能拿回多少；能不能重建逐項判定 | （尚無 plugin） |
