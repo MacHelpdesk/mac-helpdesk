@@ -15,6 +15,7 @@
 | [`mac-timemachine-fix`](https://github.com/MacHelpdesk/mac-timemachine-fix) | 時光機一直失敗時，量測設定、本機參考快照、剩餘空間與 backupd 的 log，對照已知問題的知識庫找出原因；量出常見的可排除位置，幫你決定排除清單 | Claude Code plugin、bash 腳本 |
 | [`mac-resource-diagnose`](https://github.com/MacHelpdesk/mac-resource-diagnose) | Mac 變慢時，量測 CPU 負載、記憶體壓力與 swap、最吃資源的程序，以及登入時會自己啟動的背景項目，對照已知狀況的知識庫分辨是哪一種。八個 skill：每一種資源一對 diagnose（只量測）與 fix（先問才動手），加上兩個總入口 | Claude Code plugin、bash 腳本 |
 | [`mac-disk-space`](https://github.com/MacHelpdesk/mac-disk-space) | 設計中。磁碟快滿時量出空間去哪了、哪些能清、清了能拿回多少；能不能重建逐項判定 | （尚無 plugin） |
+| [`mac-icloud-offload`](https://github.com/MacHelpdesk/mac-icloud-offload) | 把影音檔搬進 iCloud 雲碟，上傳完成後改成僅線上，讓本機那一份不再佔空間。搬移與改成僅線上都先列出固定的確認格式，同意才做；沒有回報為已上傳的檔案不會被改成僅線上 | Claude Code plugin、bash 腳本 |
 | [`mac-system`](https://github.com/MacHelpdesk/mac-system) | 設計中。系統記了過熱緊急訊號、或 Mac 自己重開之後，說明發生了什麼：背景記錄、開蓋或重開後回報、重開原因的判讀。不量溫度 | （尚無 plugin） |
 | [`mac-network-test`](https://github.com/MacHelpdesk/mac-network-test) | 網路瓶頸診斷：慢在 Wi-Fi、閘道還是上游；是被限速還是被塞住 | Swift CLI |
 | [`mac-trackpad-test`](https://github.com/MacHelpdesk/mac-trackpad-test) | 觸控板檢測：死區、點按、Force Touch、捲動、手勢 | Swift |
@@ -31,7 +32,7 @@
 
 `mac-dropbox` 在 0.7.0 之前叫 `mac-dropbox-fix`；裝過舊名稱的話先 `/plugin uninstall mac-dropbox-fix@mac-helpdesk`，再安裝新名稱。
 
-目前透過 marketplace 安裝的有 `mac-printer-setup`、`mac-dropbox`、`mac-timemachine-fix` 與 `mac-resource-diagnose`。另外兩個工具照各自 repo 的 README 編譯使用。
+目前透過 marketplace 安裝的有 `mac-printer-setup`、`mac-dropbox`、`mac-timemachine-fix`、`mac-resource-diagnose` 與 `mac-icloud-offload`。另外兩個工具照各自 repo 的 README 編譯使用。
 
 ## 結構
 
@@ -45,6 +46,7 @@ mac-helpdesk/                          # 這個 repo
     ├── mac-timemachine-fix/
     ├── mac-resource-diagnose/
     ├── mac-disk-space/
+    ├── mac-icloud-offload/
     ├── mac-network-test/
     └── mac-trackpad-test/
 ```
