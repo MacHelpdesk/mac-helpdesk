@@ -54,6 +54,19 @@
         "path": "plugin"
       },
       "category": "productivity"
+    },
+    {
+      "name": "mac-icloud-offload",
+      "description": "把影音檔搬進 iCloud 雲碟，等 iCloud 回報上傳完成，再把它們改成僅線上，讓本機那一份不再佔空間。先列出會搬哪些檔案、搬到哪裡、哪些不會搬（同名衝突、在檔案套件裡、在別的卷或別的雲端資料夾裡），用固定的確認格式給使用者看，同意才搬；沒有回報為已上傳的檔案不會被改成僅線上。搬移與改成僅線上可以隔幾天分兩次做，做完用固定格式回報實際結果。只處理 iCloud 雲碟，在 macOS 27.4 實測。",
+      "author": {
+        "name": "Che Cheng"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/MacHelpdesk/mac-icloud-offload.git",
+        "path": "plugin"
+      },
+      "category": "productivity"
     }
   ]
 }

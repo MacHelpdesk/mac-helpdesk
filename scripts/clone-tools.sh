@@ -19,6 +19,7 @@ mac-dropbox
 mac-timemachine-fix
 mac-resource-diagnose
 mac-disk-space
+mac-icloud-offload
 mac-system
 mac-network-test
 mac-trackpad-test
