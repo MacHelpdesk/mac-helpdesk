@@ -20,6 +20,7 @@ mac-timemachine-fix
 mac-resource-diagnose
 mac-disk-space
 mac-icloud-offload
+mac-remote-offload
 mac-system
 mac-network-test
 mac-trackpad-test
