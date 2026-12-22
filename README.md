@@ -17,6 +17,7 @@
 | [`mac-disk-space`](https://github.com/MacHelpdesk/mac-disk-space) | 設計中。磁碟快滿時量出空間去哪了、哪些能清、清了能拿回多少；能不能重建逐項判定 | （尚無 plugin） |
 | [`mac-icloud-offload`](https://github.com/MacHelpdesk/mac-icloud-offload) | 把影音檔搬進 iCloud 雲碟，上傳完成後改成僅線上，讓本機那一份不再佔空間。搬移與改成僅線上都先列出固定的確認格式，同意才做；沒有回報為已上傳的檔案不會被改成僅線上 | Claude Code plugin、bash 腳本 |
 | [`mac-remote-offload`](https://github.com/MacHelpdesk/mac-remote-offload) | 把影音檔經 SSH 搬到另一台 Mac 的磁碟：兩邊的 SHA-256 相同才刪除本機那一份，本機留下搬移紀錄（原始路徑、在另一台 Mac 上的路徑、checksum），之後可以查檔案在哪、照紀錄搬回原位 | Claude Code plugin、bash 腳本 |
+| [`che-vpn`](https://github.com/MacHelpdesk/che-vpn) | 用自然語言管理 Pulse VPN：列出、連線、中斷、新增與移除連線，不必安裝廠商的用戶端。網址、帳密與驗證碼都由你在本機輸入，不經過 AI | Claude Code plugin、Swift App 與 CLI |
 | [`mac-system`](https://github.com/MacHelpdesk/mac-system) | 設計中。系統記了過熱緊急訊號、或 Mac 自己重開之後，說明發生了什麼：背景記錄、開蓋或重開後回報、重開原因的判讀。不量溫度 | （尚無 plugin） |
 | [`mac-network-test`](https://github.com/MacHelpdesk/mac-network-test) | 網路瓶頸診斷：慢在 Wi-Fi、閘道還是上游；是被限速還是被塞住 | Swift CLI |
 | [`mac-trackpad-test`](https://github.com/MacHelpdesk/mac-trackpad-test) | 觸控板檢測：死區、點按、Force Touch、捲動、手勢 | Swift |
@@ -29,11 +30,14 @@
 /plugin install mac-dropbox@mac-helpdesk
 /plugin install mac-timemachine-fix@mac-helpdesk
 /plugin install mac-resource-diagnose@mac-helpdesk
+/plugin install che-vpn@mac-helpdesk
 ```
 
 `mac-dropbox` 在 0.7.0 之前叫 `mac-dropbox-fix`；裝過舊名稱的話先 `/plugin uninstall mac-dropbox-fix@mac-helpdesk`，再安裝新名稱。
 
-目前透過 marketplace 安裝的有 `mac-printer-setup`、`mac-dropbox`、`mac-timemachine-fix`、`mac-resource-diagnose`、`mac-icloud-offload` 與 `mac-remote-offload`。另外兩個工具照各自 repo 的 README 編譯使用。
+`che-vpn` 原本在 `psychquant-claude-plugins`；從那裡裝過的話先 `/plugin uninstall che-vpn@psychquant-claude-plugins`，再從這裡安裝。連線設定與已存的帳密不受影響。
+
+目前透過 marketplace 安裝的有 `mac-printer-setup`、`mac-dropbox`、`mac-timemachine-fix`、`mac-resource-diagnose`、`mac-icloud-offload`、`mac-remote-offload` 與 `che-vpn`。另外兩個工具照各自 repo 的 README 編譯使用。
 
 ## 結構
 
@@ -49,6 +53,7 @@ mac-helpdesk/                          # 這個 repo
     ├── mac-disk-space/
     ├── mac-icloud-offload/
     ├── mac-remote-offload/
+    ├── che-vpn/
     ├── mac-network-test/
     └── mac-trackpad-test/
 ```

@@ -80,6 +80,20 @@
         "path": "plugin"
       },
       "category": "productivity"
+    },
+    {
+      "name": "che-vpn",
+      "description": "在 macOS 用自然語言管理 Pulse VPN：列出、連線、中斷、新增與移除連線。網址、帳密與驗證碼都由本人在本機輸入，不經過 AI。",
+      "author": {
+        "name": "Che Cheng"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/MacHelpdesk/che-vpn.git",
+        "path": "plugin",
+        "ref": "v0.5.0"
+      },
+      "category": "productivity"
     }
   ]
 }
