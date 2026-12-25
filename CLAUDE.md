@@ -16,7 +16,7 @@ mac-helpdesk/
 
 ## 個人的設定與紀錄：`~/.config/<工具>/`
 
-這個系列的工具量到的、設定的，都是某個人的環境：位址、網段、Wi-Fi 名稱、裝置的序號與 UUID、量測的時間與地點。公開 repo 只放方法與工具。**公開 repo 要保持乾淨，前提是私人的內容有固定的地方放。** 那個地方是 `~/.config/<工具>/`，例如 `~/.config/mac-printer-setup/`。
+這個系列的工具量到的、設定的，都是某個人的環境：位址、網段、Wi-Fi 名稱、裝置的序號與 UUID、量測的時間與地點。公開 repo 只放方法與工具。**公開 repo 要保持乾淨，前提是私人的內容有固定的地方放。** 那個地方是 `~/.config/<工具>/`，例如 `~/.config/mac-printer/`。
 
 - 不放在這個專案或任何工具 repo 的目錄樹裡。工具裝的背景程式會讀那裡的設定檔，專案資料夾怎麼搬都不該影響它；私人內容不在公開 repo 的目錄樹裡，也比靠 `.gitignore` 擋更保險。
 - 開發者和一般使用者用同一個位置。一般使用者不會 clone 這個 repo。
@@ -95,7 +95,7 @@ mac-helpdesk/
 
 **每個工具的 CI**
 
-五項，缺一不可：`/bin/bash -n`、測試、manifest 是合法 JSON、隱私字串檢查、PR 上的版本檢查。跑在 macOS 機器上，因為要驗的是系統內建的 bash 3.2。新工具從 `mac-printer-setup` 複製 `.github/workflows/ci.yml` 與 `scripts/check-*.sh` 再調整。
+五項，缺一不可：`/bin/bash -n`、測試、manifest 是合法 JSON、隱私字串檢查、PR 上的版本檢查。跑在 macOS 機器上，因為要驗的是系統內建的 bash 3.2。新工具從 `mac-printer` 複製 `.github/workflows/ci.yml` 與 `scripts/check-*.sh` 再調整。
 
 ## 新增工具
 
