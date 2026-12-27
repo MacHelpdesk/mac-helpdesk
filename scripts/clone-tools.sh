@@ -18,6 +18,7 @@ mac-printer
 mac-dropbox
 mac-timemachine-fix
 mac-resource-diagnose
+mac-resource-monitor
 mac-disk-space
 mac-icloud-offload
 mac-remote-offload
