@@ -40,7 +40,7 @@
 
 `che-vpn` 原本在 `psychquant-claude-plugins`；從那裡裝過的話先 `/plugin uninstall che-vpn@psychquant-claude-plugins`，再從這裡安裝。連線設定與已存的帳密不受影響。
 
-目前透過 marketplace 安裝的有 `mac-printer`、`mac-dropbox`、`mac-timemachine-fix`、`mac-resource-diagnose`、`mac-icloud-offload`、`mac-remote-offload` 與 `che-vpn`。另外兩個工具照各自 repo 的 README 編譯使用。
+目前透過 marketplace 安裝的有 `mac-printer`、`mac-dropbox`、`mac-timemachine-fix`、`mac-resource-diagnose`、`mac-icloud-offload`、`mac-remote-offload` 與 `che-vpn`。`mac-resource-monitor` 從 [GitHub Releases](https://github.com/MacHelpdesk/mac-resource-monitor/releases/latest) 下載。另外兩個工具照各自 repo 的 README 編譯使用。
 
 ## 結構
 
