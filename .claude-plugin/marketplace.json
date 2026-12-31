@@ -105,7 +105,7 @@
         "source": "git-subdir",
         "url": "https://github.com/MacHelpdesk/mac-network-test.git",
         "path": "plugin",
-        "ref": "v0.2.0"
+        "ref": "v0.3.0"
       },
       "category": "productivity"
     }
