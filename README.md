@@ -20,7 +20,7 @@
 | [`mac-remote-offload`](https://github.com/MacHelpdesk/mac-remote-offload) | 把影音檔經 SSH 搬到另一台 Mac 的磁碟：兩邊的 SHA-256 相同才刪除本機那一份，本機留下搬移紀錄（原始路徑、在另一台 Mac 上的路徑、checksum），之後可以查檔案在哪、照紀錄搬回原位 | Claude Code plugin、bash 腳本 |
 | [`che-vpn`](https://github.com/MacHelpdesk/che-vpn) | 用自然語言管理 Pulse VPN：列出、連線、中斷、新增與移除連線，不必安裝廠商的用戶端。網址、帳密與驗證碼都由你在本機輸入，不經過 AI | Claude Code plugin、Swift App 與 CLI |
 | [`mac-system`](https://github.com/MacHelpdesk/mac-system) | 設計中。系統記了過熱緊急訊號、或 Mac 自己重開之後，說明發生了什麼：背景記錄、開蓋或重開後回報、重開原因的判讀。不量溫度 | （尚無 plugin） |
-| [`mac-network-test`](https://github.com/MacHelpdesk/mac-network-test) | 網路瓶頸診斷：慢在 Wi-Fi、閘道還是上游；是被限速還是被塞住 | Swift CLI |
+| [`mac-network-test`](https://github.com/MacHelpdesk/mac-network-test) | 網路很慢、一直斷時，量出問題在這條連線（有線或 Wi-Fi）、閘道還是之後的線路；並排比較有線與 Wi-Fi，也能測網速、分辨是被限速還是被塞住。只量測，不改設定 | Claude Code plugin、Swift CLI |
 | [`mac-trackpad-test`](https://github.com/MacHelpdesk/mac-trackpad-test) | 觸控板檢測：死區、點按、Force Touch、捲動、手勢 | Swift |
 
 ## 安裝 plugin

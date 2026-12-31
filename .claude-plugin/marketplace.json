@@ -94,6 +94,20 @@
         "ref": "v0.8.0"
       },
       "category": "productivity"
+    },
+    {
+      "name": "mac-network-test",
+      "description": "網路很慢、一直斷、視訊會卡時，量出問題在哪一段：這條連線（有線或 Wi-Fi）、閘道，還是閘道之後的線路。有線與 Wi-Fi 同時連著時可以並排比較，也能測網速。只量測，不改任何設定。第一次使用會下載已簽章、公證的量測程式。",
+      "author": {
+        "name": "Che Cheng"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/MacHelpdesk/mac-network-test.git",
+        "path": "plugin",
+        "ref": "v0.2.0"
+      },
+      "category": "productivity"
     }
   ]
 }
