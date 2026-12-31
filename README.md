@@ -15,7 +15,7 @@
 | [`mac-timemachine-fix`](https://github.com/MacHelpdesk/mac-timemachine-fix) | 時光機一直失敗時，量測設定、本機參考快照、剩餘空間與 backupd 的 log，對照已知問題的知識庫找出原因；量出常見的可排除位置，幫你決定排除清單 | Claude Code plugin、bash 腳本 |
 | [`mac-resource-diagnose`](https://github.com/MacHelpdesk/mac-resource-diagnose) | Mac 變慢時，量測 CPU 負載、記憶體壓力與 swap、最吃資源的程序，以及登入時會自己啟動的背景項目，對照已知狀況的知識庫分辨是哪一種。九個 skill：每一種資源一對 diagnose（只量測）與 fix（先問才動手），兩個總入口，加上 suspect-diagnose：查某一支可疑程式是什麼、誰開的、還有沒有用 | Claude Code plugin、bash 腳本 |
 | [`mac-resource-monitor`](https://github.com/MacHelpdesk/mac-resource-monitor) | 選單列 App，持續顯示 CPU 被哪個 App 或哪個 Claude Code session 用掉，保留最近 6 小時；記憶體快用完時，先暫停正在暴增的程式再問你 | [App](https://github.com/MacHelpdesk/mac-resource-monitor/releases/latest)，適用於 Apple 晶片 |
-| [`mac-disk-space`](https://github.com/MacHelpdesk/mac-disk-space) | 設計中。磁碟快滿時量出空間去哪了、哪些能清、清了能拿回多少；能不能重建逐項判定 | （尚無 plugin） |
+| [`mac-disk-space`](https://github.com/MacHelpdesk/mac-disk-space) | 磁碟快滿時，量出空間去哪了（各卷、時光機本機快照、記憶體交換檔、常見的快取與下載位置），一個位置一列讓你逐項決定，只處理你點名的那幾列；也能只處理時光機本機快照。雲端同步資料夾只能改成僅線上，不刪除 | Claude Code plugin、bash 腳本 |
 | [`mac-icloud-offload`](https://github.com/MacHelpdesk/mac-icloud-offload) | 把影音檔搬進 iCloud 雲碟，上傳完成後改成僅線上，讓本機那一份不再佔空間。搬移與改成僅線上都先列出固定的確認格式，同意才做；沒有回報為已上傳的檔案不會被改成僅線上 | Claude Code plugin、bash 腳本 |
 | [`mac-remote-offload`](https://github.com/MacHelpdesk/mac-remote-offload) | 把影音檔經 SSH 搬到另一台 Mac 的磁碟：兩邊的 SHA-256 相同才刪除本機那一份，本機留下搬移紀錄（原始路徑、在另一台 Mac 上的路徑、checksum），之後可以查檔案在哪、照紀錄搬回原位 | Claude Code plugin、bash 腳本 |
 | [`che-vpn`](https://github.com/MacHelpdesk/che-vpn) | 用自然語言管理 Pulse VPN：列出、連線、中斷、新增與移除連線，不必安裝廠商的用戶端。網址、帳密與驗證碼都由你在本機輸入，不經過 AI | Claude Code plugin、Swift App 與 CLI |
@@ -31,6 +31,7 @@
 /plugin install mac-dropbox@mac-helpdesk
 /plugin install mac-timemachine-fix@mac-helpdesk
 /plugin install mac-resource-diagnose@mac-helpdesk
+/plugin install mac-disk-space@mac-helpdesk
 /plugin install che-vpn@mac-helpdesk
 ```
 
@@ -40,7 +41,7 @@
 
 `che-vpn` 原本在 `psychquant-claude-plugins`；從那裡裝過的話先 `/plugin uninstall che-vpn@psychquant-claude-plugins`，再從這裡安裝。連線設定與已存的帳密不受影響。
 
-目前透過 marketplace 安裝的有 `mac-printer`、`mac-dropbox`、`mac-timemachine-fix`、`mac-resource-diagnose`、`mac-icloud-offload`、`mac-remote-offload` 與 `che-vpn`。`mac-resource-monitor` 從 [GitHub Releases](https://github.com/MacHelpdesk/mac-resource-monitor/releases/latest) 下載。另外兩個工具照各自 repo 的 README 編譯使用。
+目前透過 marketplace 安裝的有 `mac-printer`、`mac-dropbox`、`mac-timemachine-fix`、`mac-resource-diagnose`、`mac-disk-space`、`mac-icloud-offload`、`mac-remote-offload` 與 `che-vpn`。`mac-resource-monitor` 從 [GitHub Releases](https://github.com/MacHelpdesk/mac-resource-monitor/releases/latest) 下載。另外兩個工具照各自 repo 的 README 編譯使用。
 
 ## 結構
 
